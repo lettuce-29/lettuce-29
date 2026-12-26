@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#022C22"/><stop offset="0.5" stop-color="#065F46"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs>
+  <path fill="url(#g)" d="M0 0H900V180C750 230 600 140 450 180S150 230 0 180Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 0H900V180C750 230 600 140 450 180S150 230 0 180Z;M0 0H900V180C750 140 600 230 450 190S150 140 0 180Z;M0 0H900V180C750 230 600 140 450 180S150 230 0 180Z"/>
+  </path>
+  <text x="450" y="110" text-anchor="middle" font-family="Segoe Script, Brush Script MT, cursive" font-style="italic" font-size="52" fill="#ECFDF5">Hey, Pixels have stories too</text>
+</svg>
